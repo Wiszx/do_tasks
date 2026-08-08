@@ -1,0 +1,26 @@
+<?php
+
+namespace App\Database\Migrations;
+
+use CodeIgniter\Database\Migration;
+
+class AddIsLoginToUsers extends Migration
+{
+      public function up()
+      {
+            $this->forge->addColumn('users', [
+                  'is_login' => [
+                        'type' => 'TINYINT',
+                        'constraint' => 1,
+                        'default' => 0,
+                        'null' => false,
+                        'comment' => '1=active login, 0=logout'
+                  ]
+            ]);
+      }
+
+      public function down()
+      {
+            $this->forge->dropColumn('users', 'is_login');
+      }
+}

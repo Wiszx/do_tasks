@@ -1,0 +1,2519 @@
+{
+  "apidogProject": "1.0.0",
+  "$schema": {
+    "app": "apidog",
+    "type": "project",
+    "version": "1.2.0"
+  },
+  "info": {
+    "name": "do_task",
+    "description": "",
+    "mockRule": {
+      "rules": [],
+      "enableSystemRule": true
+    }
+  },
+  "projectSetting": {
+    "id": "1179928",
+    "auth": {},
+    "securityScheme": {},
+    "gateway": [],
+    "language": "en-US",
+    "apiStatuses": [
+      "developing",
+      "testing",
+      "released",
+      "deprecated"
+    ],
+    "mockSettings": {},
+    "preProcessors": [],
+    "postProcessors": [],
+    "advancedSettings": {
+      "enableJsonc": false,
+      "enableBigint": false,
+      "responseValidate": true,
+      "enableTestScenarioSetting": false,
+      "enableYAPICompatScript": false,
+      "isDefaultUrlEncoding": 3,
+      "publishedDocUrlRules": {
+        "defaultRule": "SLUGIFY_WITH_RESOURCE_KEY",
+        "resourceKeyStandard": "NEW"
+      }
+    },
+    "initialDisabledMockIds": [],
+    "servers": [
+      {
+        "id": "default",
+        "name": "Default Server",
+        "moduleId": 1046492
+      },
+      {
+        "id": "1046494",
+        "name": "Default Server",
+        "moduleId": 1046494
+      }
+    ],
+    "cloudMock": {
+      "security": "free",
+      "enable": false,
+      "tokenKey": "apidogToken"
+    }
+  },
+  "apiCollection": [
+    {
+      "name": "Root",
+      "id": 6246798,
+      "auth": {},
+      "securityScheme": {},
+      "parentId": 0,
+      "serverId": "",
+      "description": "",
+      "identityPattern": {
+        "httpApi": {
+          "type": "methodAndPath",
+          "bodyType": "",
+          "fields": []
+        }
+      },
+      "shareSettings": {},
+      "visibility": "SHARED",
+      "moduleId": 1046492,
+      "preProcessors": [
+        {
+          "id": "inheritProcessors",
+          "type": "inheritProcessors",
+          "data": {}
+        }
+      ],
+      "postProcessors": [
+        {
+          "id": "inheritProcessors",
+          "type": "inheritProcessors",
+          "data": {}
+        }
+      ],
+      "inheritPostProcessors": {},
+      "inheritPreProcessors": {},
+      "items": []
+    },
+    {
+      "name": "Root",
+      "id": 6246809,
+      "auth": {},
+      "securityScheme": {},
+      "parentId": 0,
+      "serverId": "",
+      "description": "",
+      "identityPattern": {
+        "httpApi": {
+          "type": "methodAndPath",
+          "bodyType": "",
+          "fields": []
+        }
+      },
+      "shareSettings": {},
+      "visibility": "SHARED",
+      "moduleId": 1046494,
+      "preProcessors": [
+        {
+          "id": "inheritProcessors",
+          "type": "inheritProcessors",
+          "data": {}
+        }
+      ],
+      "postProcessors": [
+        {
+          "id": "inheritProcessors",
+          "type": "inheritProcessors",
+          "data": {}
+        }
+      ],
+      "inheritPostProcessors": {},
+      "inheritPreProcessors": {},
+      "items": [
+        {
+          "name": "POST Registrasi User",
+          "api": {
+            "id": "26900261",
+            "method": "post",
+            "path": "/auth/register",
+            "parameters": {
+              "query": [],
+              "path": [],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "OMOmP3AN18",
+                  "name": "Content-Type",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "application/json",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {},
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "151161820",
+                "code": 201,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "messages": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "messages"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "messages"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "application/json",
+              "parameters": [],
+              "jsonSchema": {
+                "type": "object",
+                "properties": {},
+                "x-apidog-orders": []
+              },
+              "required": true,
+              "mediaType": "",
+              "examples": [
+                {
+                  "mediaType": "application/json",
+                  "value": "{\n    \"nama\": \"Wisnawa1\",\n    \"email\": \"wiss@gmail.com\",\n    \"password\": \"Wisnawa12\",\n    \"konfirmasi_password\": \"Wisnawa12\"\n}"
+                }
+              ],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 6,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "POST Login User",
+          "api": {
+            "id": "26900262",
+            "method": "post",
+            "path": "/auth/login",
+            "parameters": {
+              "query": [],
+              "path": [],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "D8OPFIDojR",
+                  "name": "Content-Type",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "application/json",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {},
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "131714166",
+                "code": 200,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "messages": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "token": {
+                          "type": "string"
+                        },
+                        "user": {
+                          "type": "object",
+                          "properties": {
+                            "id_user": {
+                              "type": "integer"
+                            },
+                            "nama": {
+                              "type": "string"
+                            },
+                            "email": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "id_user",
+                            "nama",
+                            "email"
+                          ],
+                          "x-apidog-orders": [
+                            "id_user",
+                            "nama",
+                            "email"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "token",
+                        "user"
+                      ],
+                      "x-apidog-orders": [
+                        "token",
+                        "user"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "application/json",
+              "parameters": [],
+              "jsonSchema": {
+                "type": "object",
+                "properties": {},
+                "x-apidog-orders": []
+              },
+              "required": true,
+              "mediaType": "",
+              "examples": [
+                {
+                  "mediaType": "application/json",
+                  "value": "{\n    \"email\": \"wiss@gmail.com\",\n    \"password\": \"Wisnawa12\"\n}"
+                }
+              ],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 12,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "GET Data User Login",
+          "api": {
+            "id": "26900263",
+            "method": "get",
+            "path": "/auth/me",
+            "parameters": {
+              "query": [],
+              "path": [],
+              "cookie": [],
+              "header": []
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "114231431",
+                "code": 200,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "id_user": {
+                          "type": "integer"
+                        },
+                        "nama": {
+                          "type": "string"
+                        },
+                        "email": {
+                          "type": "string"
+                        },
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id_user",
+                        "nama",
+                        "email",
+                        "created_at",
+                        "updated_at"
+                      ],
+                      "x-apidog-orders": [
+                        "id_user",
+                        "nama",
+                        "email",
+                        "created_at",
+                        "updated_at"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "data"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "data"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "none",
+              "parameters": [],
+              "required": true,
+              "mediaType": "",
+              "examples": [],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 18,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "PUT Update Data User Login",
+          "api": {
+            "id": "26900265",
+            "method": "put",
+            "path": "/auth/update",
+            "parameters": {
+              "query": [],
+              "path": [],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "o68Z3Y0XSl",
+                  "name": "Authorization",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MjkyNDEsImV4cCI6MTc2ODgzMjg0MSwidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.WgWG7T6b0MDLqGveR8KOYmS1MXVykYR3qF6bHG2sZ5c",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "149700106",
+                "code": 200,
+                "name": "OK",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "messages": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "id_user": {
+                          "type": "string"
+                        },
+                        "nama": {
+                          "type": "string"
+                        },
+                        "email": {
+                          "type": "string"
+                        },
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id_user",
+                        "nama",
+                        "email",
+                        "created_at",
+                        "updated_at"
+                      ],
+                      "x-apidog-orders": [
+                        "id_user",
+                        "nama",
+                        "email",
+                        "created_at",
+                        "updated_at"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "application/json",
+              "parameters": [],
+              "jsonSchema": {
+                "type": "object",
+                "properties": {},
+                "x-apidog-orders": []
+              },
+              "required": true,
+              "mediaType": "",
+              "examples": [
+                {
+                  "mediaType": "application/json",
+                  "value": "{\n    \"password_lama\": \"Wisnawa12\",\n    \"password\": \"Wisnawa\",\n    \"konfirmasi_password\": \"Wisnawa\"\n}"
+                }
+              ],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 30,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "POST Logout User",
+          "api": {
+            "id": "26900264",
+            "method": "post",
+            "path": "/auth/logout",
+            "parameters": {
+              "query": [],
+              "path": [],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "LlJEgtFjsk",
+                  "name": "Authorization",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MjkyOTMsImV4cCI6MTc2ODgzMjg5MywidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.eb8dZgzX7_ac0OpNAAhGeLf_rJ3M-7V8TijnJbQv0mo",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "103000169",
+                "code": 200,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "messages": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "messages"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "messages"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "none",
+              "parameters": [],
+              "required": true,
+              "mediaType": "",
+              "examples": [],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 24,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "DELETE Akun User",
+          "api": {
+            "id": "26902801",
+            "method": "delete",
+            "path": "/auth/me",
+            "parameters": {
+              "header": [
+                {
+                  "required": false,
+                  "description": "",
+                  "type": "string",
+                  "id": "REQyyIDwvx",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4Mjg4MjcsImV4cCI6MTc2ODgzMjQyNywidWlkIjoiMjIiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.rS_asV9eF5La97iMxbc1UJFWCySTj2du5L92ZOr0914",
+                  "enable": true,
+                  "name": "Authorization"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "199105501",
+                "code": 200,
+                "name": "Success",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [
+              {
+                "name": "OK",
+                "data": "{\n    \"status\": 200,\n    \"error\": null,\n    \"messages\": \"Akun berhasil dihapus\"\n}",
+                "responseId": "199105501"
+              }
+            ],
+            "requestBody": {
+              "type": "application/json",
+              "parameters": [],
+              "jsonSchema": {
+                "type": "object",
+                "properties": {}
+              },
+              "required": true,
+              "mediaType": "",
+              "examples": [
+                {
+                  "mediaType": "application/json",
+                  "value": "{\r\n    \"password\": \"Wisnawa\" \r\n}"
+                }
+              ],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 82,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "POST Tambah Task",
+          "api": {
+            "id": "26900266",
+            "method": "post",
+            "path": "/tasks",
+            "parameters": {
+              "query": [],
+              "path": [],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "o4AWH4lNlW",
+                  "name": "Authorization",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MjkyOTMsImV4cCI6MTc2ODgzMjg5MywidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.eb8dZgzX7_ac0OpNAAhGeLf_rJ3M-7V8TijnJbQv0mo",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "107461500",
+                "code": 201,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "messages": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "id_task": {
+                          "type": "integer"
+                        },
+                        "id_user": {
+                          "type": "integer"
+                        },
+                        "task": {
+                          "type": "string"
+                        },
+                        "waktu": {
+                          "type": "string"
+                        },
+                        "tanggal": {
+                          "type": "string"
+                        },
+                        "keterangan": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "integer"
+                        },
+                        "prioritas": {
+                          "type": "integer"
+                        },
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id_task",
+                        "id_user",
+                        "task",
+                        "waktu",
+                        "tanggal",
+                        "keterangan",
+                        "status",
+                        "prioritas",
+                        "created_at",
+                        "updated_at"
+                      ],
+                      "x-apidog-orders": [
+                        "id_task",
+                        "id_user",
+                        "task",
+                        "waktu",
+                        "tanggal",
+                        "keterangan",
+                        "status",
+                        "prioritas",
+                        "created_at",
+                        "updated_at"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "application/json",
+              "parameters": [],
+              "jsonSchema": {
+                "type": "object",
+                "properties": {},
+                "x-apidog-orders": []
+              },
+              "required": true,
+              "mediaType": "",
+              "examples": [
+                {
+                  "mediaType": "application/json",
+                  "value": "{\n    \"task\": \"Belajar CodeIgniter 50\",\n    \"waktu\": \"10:00:00\",\n    \"tanggal\": \"2026-01-05\",\n    \"keterangan\": \"Fokus belajar REST AIR dan JWT\",\n    \"status\": 0,\n    \"prioritas\": 1\n}\n"
+                }
+              ],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 36,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "GET All Tasks",
+          "api": {
+            "id": "26900267",
+            "method": "get",
+            "path": "/tasks",
+            "parameters": {
+              "query": [],
+              "path": [],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "dGEzHyMKsM",
+                  "name": "Authorization",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MjkyOTMsImV4cCI6MTc2ODgzMjg5MywidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.eb8dZgzX7_ac0OpNAAhGeLf_rJ3M-7V8TijnJbQv0mo",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "147736753",
+                "code": 200,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id_task": {
+                            "type": "integer"
+                          },
+                          "id_user": {
+                            "type": "integer"
+                          },
+                          "task": {
+                            "type": "string"
+                          },
+                          "waktu": {
+                            "type": "string"
+                          },
+                          "tanggal": {
+                            "type": "string"
+                          },
+                          "keterangan": {
+                            "type": "string"
+                          },
+                          "status": {
+                            "type": "integer"
+                          },
+                          "prioritas": {
+                            "type": "integer"
+                          },
+                          "created_at": {
+                            "type": "string"
+                          },
+                          "updated_at": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "id_task",
+                          "id_user",
+                          "task",
+                          "waktu",
+                          "tanggal",
+                          "keterangan",
+                          "status",
+                          "prioritas",
+                          "created_at",
+                          "updated_at"
+                        ],
+                        "x-apidog-orders": [
+                          "id_task",
+                          "id_user",
+                          "task",
+                          "waktu",
+                          "tanggal",
+                          "keterangan",
+                          "status",
+                          "prioritas",
+                          "created_at",
+                          "updated_at"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "data"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "data"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "none",
+              "parameters": [],
+              "required": true,
+              "mediaType": "",
+              "examples": [],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 42,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "GET All Taks dengan Filter",
+          "api": {
+            "id": "26912726",
+            "method": "get",
+            "path": "/tasks",
+            "parameters": {
+              "query": [
+                {
+                  "required": false,
+                  "description": "",
+                  "type": "string",
+                  "id": "LBC0HPWTCa",
+                  "enable": true,
+                  "name": "tanggal",
+                  "example": "2026-01-30"
+                }
+              ],
+              "header": [
+                {
+                  "required": false,
+                  "description": "",
+                  "type": "string",
+                  "id": "PlncVQnmMF",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MjkyNDEsImV4cCI6MTc2ODgzMjg0MSwidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.WgWG7T6b0MDLqGveR8KOYmS1MXVykYR3qF6bHG2sZ5c",
+                  "enable": true,
+                  "name": "Authorization"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "182820931",
+                "code": 200,
+                "name": "Success",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [
+              {
+                "name": "OK",
+                "data": "{\n    \"status\": 200,\n    \"error\": null,\n    \"data\": [\n        {\n            \"id_task\": \"12\",\n            \"id_user\": \"23\",\n            \"task\": \"Belajar CodeIgniter 4 - Updated\",\n            \"waktu\": \"14:00:00\",\n            \"tanggal\": \"2026-01-05\",\n            \"keterangan\": \"Fokus belajar REST AIR dan JWT\",\n            \"status\": \"2\",\n            \"prioritas\": \"0\",\n            \"created_at\": \"2026-01-19 13:28:45\",\n            \"updated_at\": \"2026-01-19 13:30:51\"\n        }\n    ],\n    \"total\": 1,\n    \"filter\": {\n        \"prioritas\": \"Normal\"\n    }\n}",
+                "responseId": "182820931"
+              }
+            ],
+            "requestBody": {
+              "type": "none",
+              "parameters": [],
+              "required": true,
+              "mediaType": "",
+              "examples": [],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 92,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "GET Detail Tasks",
+          "api": {
+            "id": "26900268",
+            "method": "get",
+            "path": "/tasks/{id}",
+            "parameters": {
+              "query": [],
+              "path": [
+                {
+                  "id": "id#0",
+                  "name": "id",
+                  "required": true,
+                  "enable": true,
+                  "description": "",
+                  "example": "12",
+                  "type": "integer",
+                  "schema": {
+                    "type": "integer"
+                  }
+                }
+              ],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "urExEpLfFt",
+                  "name": "Authorization",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MjkyOTMsImV4cCI6MTc2ODgzMjg5MywidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.eb8dZgzX7_ac0OpNAAhGeLf_rJ3M-7V8TijnJbQv0mo",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "131064357",
+                "code": 200,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "id_task": {
+                          "type": "integer"
+                        },
+                        "id_user": {
+                          "type": "integer"
+                        },
+                        "task": {
+                          "type": "string"
+                        },
+                        "waktu": {
+                          "type": "string"
+                        },
+                        "tanggal": {
+                          "type": "string"
+                        },
+                        "keterangan": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "integer"
+                        },
+                        "prioritas": {
+                          "type": "integer"
+                        },
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id_task",
+                        "id_user",
+                        "task",
+                        "waktu",
+                        "tanggal",
+                        "keterangan",
+                        "status",
+                        "prioritas",
+                        "created_at",
+                        "updated_at"
+                      ],
+                      "x-apidog-orders": [
+                        "id_task",
+                        "id_user",
+                        "task",
+                        "waktu",
+                        "tanggal",
+                        "keterangan",
+                        "status",
+                        "prioritas",
+                        "created_at",
+                        "updated_at"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "data"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "data"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "none",
+              "parameters": [],
+              "required": true,
+              "mediaType": "",
+              "examples": [],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 48,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "PUT Update Tasks",
+          "api": {
+            "id": "26900269",
+            "method": "put",
+            "path": "/tasks/{id}",
+            "parameters": {
+              "query": [],
+              "path": [
+                {
+                  "id": "id#0",
+                  "name": "id",
+                  "required": true,
+                  "enable": true,
+                  "description": "",
+                  "example": "12",
+                  "type": "integer",
+                  "schema": {
+                    "type": "integer"
+                  }
+                }
+              ],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "iA4kIZBm6M",
+                  "name": "Authorization",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MjkyOTMsImV4cCI6MTc2ODgzMjg5MywidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.eb8dZgzX7_ac0OpNAAhGeLf_rJ3M-7V8TijnJbQv0mo",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "104617384",
+                "code": 200,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "messages": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "id_task": {
+                          "type": "integer"
+                        },
+                        "id_user": {
+                          "type": "integer"
+                        },
+                        "task": {
+                          "type": "string"
+                        },
+                        "waktu": {
+                          "type": "string"
+                        },
+                        "tanggal": {
+                          "type": "string"
+                        },
+                        "keterangan": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "integer"
+                        },
+                        "prioritas": {
+                          "type": "integer"
+                        },
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id_task",
+                        "id_user",
+                        "task",
+                        "waktu",
+                        "tanggal",
+                        "keterangan",
+                        "status",
+                        "prioritas",
+                        "created_at",
+                        "updated_at"
+                      ],
+                      "x-apidog-orders": [
+                        "id_task",
+                        "id_user",
+                        "task",
+                        "waktu",
+                        "tanggal",
+                        "keterangan",
+                        "status",
+                        "prioritas",
+                        "created_at",
+                        "updated_at"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "application/json",
+              "parameters": [],
+              "jsonSchema": {
+                "type": "object",
+                "properties": {},
+                "x-apidog-orders": []
+              },
+              "required": true,
+              "mediaType": "",
+              "examples": [
+                {
+                  "mediaType": "application/json",
+                  "value": "{\n    \"task\": \"Belajar CodeIgniter 4 - Updated\",\n    \"waktu\": \"14:00:00\",\n    \"prioritas\": 0\n}\n"
+                }
+              ],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 54,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "PUT Update Status Taks ke Start",
+          "api": {
+            "id": "26900271",
+            "method": "put",
+            "path": "/tasks/{id}/start",
+            "parameters": {
+              "query": [],
+              "path": [
+                {
+                  "id": "id#0",
+                  "name": "id",
+                  "required": true,
+                  "enable": true,
+                  "description": "",
+                  "example": "12",
+                  "type": "integer",
+                  "schema": {
+                    "type": "integer"
+                  }
+                }
+              ],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "OpqtMBqoge",
+                  "name": "Authorization",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MjkyOTMsImV4cCI6MTc2ODgzMjg5MywidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.eb8dZgzX7_ac0OpNAAhGeLf_rJ3M-7V8TijnJbQv0mo",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "100112847",
+                "code": 200,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "messages": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "id_task": {
+                          "type": "integer"
+                        },
+                        "id_user": {
+                          "type": "integer"
+                        },
+                        "task": {
+                          "type": "string"
+                        },
+                        "waktu": {
+                          "type": "string"
+                        },
+                        "tanggal": {
+                          "type": "string"
+                        },
+                        "keterangan": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "integer"
+                        },
+                        "prioritas": {
+                          "type": "integer"
+                        },
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id_task",
+                        "id_user",
+                        "task",
+                        "waktu",
+                        "tanggal",
+                        "keterangan",
+                        "status",
+                        "prioritas",
+                        "created_at",
+                        "updated_at"
+                      ],
+                      "x-apidog-orders": [
+                        "id_task",
+                        "id_user",
+                        "task",
+                        "waktu",
+                        "tanggal",
+                        "keterangan",
+                        "status",
+                        "prioritas",
+                        "created_at",
+                        "updated_at"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "none",
+              "parameters": [],
+              "required": true,
+              "mediaType": "",
+              "examples": [],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 66,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "PUT Update Taks ke Selesai",
+          "api": {
+            "id": "26900272",
+            "method": "put",
+            "path": "/tasks/{id}/complete",
+            "parameters": {
+              "query": [],
+              "path": [
+                {
+                  "id": "id#0",
+                  "name": "id",
+                  "required": true,
+                  "enable": true,
+                  "description": "",
+                  "example": "12",
+                  "type": "integer",
+                  "schema": {
+                    "type": "integer"
+                  }
+                }
+              ],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "FJc9GHili9",
+                  "name": "Authorization",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MjkyOTMsImV4cCI6MTc2ODgzMjg5MywidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.eb8dZgzX7_ac0OpNAAhGeLf_rJ3M-7V8TijnJbQv0mo",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "140293087",
+                "code": 200,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "messages": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "id_task": {
+                          "type": "integer"
+                        },
+                        "id_user": {
+                          "type": "integer"
+                        },
+                        "task": {
+                          "type": "string"
+                        },
+                        "waktu": {
+                          "type": "string"
+                        },
+                        "tanggal": {
+                          "type": "string"
+                        },
+                        "keterangan": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "integer"
+                        },
+                        "prioritas": {
+                          "type": "integer"
+                        },
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "updated_at": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id_task",
+                        "id_user",
+                        "task",
+                        "waktu",
+                        "tanggal",
+                        "keterangan",
+                        "status",
+                        "prioritas",
+                        "created_at",
+                        "updated_at"
+                      ],
+                      "x-apidog-orders": [
+                        "id_task",
+                        "id_user",
+                        "task",
+                        "waktu",
+                        "tanggal",
+                        "keterangan",
+                        "status",
+                        "prioritas",
+                        "created_at",
+                        "updated_at"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "messages",
+                    "data"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "none",
+              "parameters": [],
+              "required": true,
+              "mediaType": "",
+              "examples": [],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 72,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        },
+        {
+          "name": "DELETE Hapus Tasks",
+          "api": {
+            "id": "26900270",
+            "method": "delete",
+            "path": "/tasks/{id}",
+            "parameters": {
+              "query": [],
+              "path": [
+                {
+                  "id": "id#0",
+                  "name": "id",
+                  "required": true,
+                  "enable": true,
+                  "description": "",
+                  "example": "13",
+                  "type": "integer",
+                  "schema": {
+                    "type": "integer"
+                  }
+                }
+              ],
+              "cookie": [],
+              "header": [
+                {
+                  "id": "GloftO7qjF",
+                  "name": "Authorization",
+                  "required": false,
+                  "enable": true,
+                  "description": "",
+                  "example": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MjkyOTMsImV4cCI6MTc2ODgzMjg5MywidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.eb8dZgzX7_ac0OpNAAhGeLf_rJ3M-7V8TijnJbQv0mo",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "token": "{{token}}"
+              }
+            },
+            "securityScheme": {},
+            "commonParameters": {
+              "query": [],
+              "body": [],
+              "cookie": [],
+              "header": []
+            },
+            "responses": [
+              {
+                "id": "127950537",
+                "code": 200,
+                "name": "",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "integer"
+                    },
+                    "error": {
+                      "type": "null"
+                    },
+                    "messages": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "error",
+                    "messages"
+                  ],
+                  "x-apidog-orders": [
+                    "status",
+                    "error",
+                    "messages"
+                  ]
+                },
+                "itemSchema": {},
+                "description": "",
+                "contentType": "json",
+                "mediaType": ""
+              }
+            ],
+            "responseExamples": [],
+            "requestBody": {
+              "type": "none",
+              "parameters": [],
+              "required": true,
+              "mediaType": "",
+              "examples": [],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 60,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 1046494,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        }
+      ]
+    }
+  ],
+  "socketCollection": [],
+  "docCollection": [],
+  "webSocketCollection": [],
+  "socketIOCollection": [],
+  "responseCollection": [
+    {
+      "_databaseId": 1294688,
+      "updatedAt": "2026-01-19T11:06:11.000Z",
+      "name": "Root",
+      "type": "root",
+      "children": [],
+      "moduleId": 1046492,
+      "parentId": 0,
+      "id": 1294688,
+      "ordering": [],
+      "items": []
+    },
+    {
+      "_databaseId": 1294692,
+      "updatedAt": "2026-01-19T11:07:46.000Z",
+      "name": "Root",
+      "type": "root",
+      "children": [],
+      "moduleId": 1046494,
+      "parentId": 0,
+      "id": 1294692,
+      "ordering": [],
+      "items": []
+    }
+  ],
+  "schemaCollection": [
+    {
+      "id": 2984991,
+      "name": "Root",
+      "visibility": "SHARED",
+      "moduleId": 1046492,
+      "items": [],
+      "ordering": []
+    },
+    {
+      "id": 2985008,
+      "name": "Root",
+      "visibility": "SHARED",
+      "moduleId": 1046494,
+      "items": [],
+      "ordering": []
+    }
+  ],
+  "securitySchemeCollection": [
+    {
+      "id": 1016550,
+      "moduleId": 1046492,
+      "name": "Root",
+      "items": [],
+      "ordering": []
+    },
+    {
+      "id": 1014122,
+      "moduleId": 1046494,
+      "name": "Root",
+      "items": [],
+      "ordering": []
+    }
+  ],
+  "requestCollection": [
+    {
+      "name": "Root",
+      "children": [],
+      "ordering": [
+        "requestFolder.9174322"
+      ],
+      "items": []
+    }
+  ],
+  "apiTestCaseCollection": [
+    {
+      "name": "Root",
+      "children": [],
+      "items": []
+    }
+  ],
+  "testCaseReferences": [],
+  "environments": [
+    {
+      "name": "Develop Env",
+      "requestProxyAgentSettings": {},
+      "variables": [],
+      "parameters": {
+        "cookie": [],
+        "query": [],
+        "header": [],
+        "body": []
+      },
+      "type": "normal",
+      "visibility": "protected",
+      "ordering": 0,
+      "tags": [
+        {
+          "name": "",
+          "color": "#9373EE"
+        }
+      ],
+      "advancedSettings": {},
+      "id": "5484548",
+      "baseUrl": "http://localhost:8081/api",
+      "baseUrls": {
+        "1046492": "http://localhost:8081/api",
+        "1046494": "http://localhost:8081/api"
+      },
+      "socketioBaseUrls": {},
+      "websocketBaseUrls": {}
+    }
+  ],
+  "commonScripts": [],
+  "databaseConnections": [],
+  "globalVariables": [
+    {
+      "id": "1179875",
+      "variables": [
+        {
+          "name": "token",
+          "securityType": "default",
+          "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MzMyMTAsImV4cCI6MTc2ODgzNjgxMCwidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.qai8nqymVHrh-aMSiMoYZHUgAJEEPkK644hyFel0Kec",
+          "description": "",
+          "isBindInitial": true,
+          "initialValue": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3Njg4MzMyMTAsImV4cCI6MTc2ODgzNjgxMCwidWlkIjoiMjMiLCJlbWFpbCI6Indpc0BnbWFpbC5jb20ifQ.qai8nqymVHrh-aMSiMoYZHUgAJEEPkK644hyFel0Kec",
+          "isSync": true
+        }
+      ]
+    }
+  ],
+  "commonParameters": {
+    "id": 334918,
+    "createdAt": "2026-01-19T14:21:13.000Z",
+    "updatedAt": "2026-01-19T14:23:15.000Z",
+    "deletedAt": null,
+    "parameters": {
+      "header": []
+    },
+    "projectId": 1179875,
+    "creatorId": 880599,
+    "editorId": 880599
+  },
+  "customFunctions": [],
+  "projectTestCaseCategories": [
+    {
+      "id": 799738,
+      "name": "Positive",
+      "description": "Valid inputs and correct expected results, representing typical usage."
+    },
+    {
+      "id": 799739,
+      "name": "Negative",
+      "description": "Negative, invalid inputs such as missing fields, wrong types, unsupported methods, etc."
+    },
+    {
+      "id": 799740,
+      "name": "Boundary",
+      "description": "Extreme or edge conditions, such as maximum string length, empty values, zero, null, etc."
+    },
+    {
+      "id": 799741,
+      "name": "Security",
+      "description": "Test cases that may expose API security risks."
+    },
+    {
+      "id": 799742,
+      "name": "Other",
+      "description": "Test cases not classified under existing categories."
+    }
+  ],
+  "projectTestCaseTags": [
+    {
+      "id": 2728341,
+      "name": "Required Fields Only",
+      "description": "Send only the required fields with valid values, omitting all optional fields, to test minimal valid requests."
+    },
+    {
+      "id": 2728342,
+      "name": "Valid Semantic",
+      "description": "Use values that are syntactically correct and also make sense in the business logic or domain context."
+    },
+    {
+      "id": 2728343,
+      "name": "Enum Combination Coverage",
+      "description": "For all enum-type parameters, apply orthogonal design to systematically construct test case combinations of parameters and their enum values, dedicated to testing enum coverage."
+    },
+    {
+      "id": 2728344,
+      "name": "Other Positive Case",
+      "description": "Provide realistic and valid inputs that match the API specification, producing the correct and expected result."
+    },
+    {
+      "id": 2728345,
+      "name": "Missing Required Fields",
+      "description": "Omit one or more required fields in the request body or parameters."
+    },
+    {
+      "id": 2728346,
+      "name": "Invalid Values",
+      "description": "Provide values that are within the correct type and format, but logically invalid for the field."
+    },
+    {
+      "id": 2728347,
+      "name": "Type Errors",
+      "description": "Use values with incorrect data types, such as sending a string instead of an integer."
+    },
+    {
+      "id": 2728348,
+      "name": "Format Errors",
+      "description": "Provide values in an incorrect format, e.g., wrong date pattern, malformed email address."
+    },
+    {
+      "id": 2728349,
+      "name": "Semantic Errors",
+      "description": "Use syntactically correct and properly formatted values that are logically impossible or violate domain rules."
+    },
+    {
+      "id": 2728350,
+      "name": "Other Negative Case",
+      "description": "Provide invalid or unexpected inputs that should trigger error handling or rejection by the API."
+    },
+    {
+      "id": 2728351,
+      "name": "Null",
+      "description": "Must be the JSON literal `null` (not empty, not \"null\")."
+    },
+    {
+      "id": 2728352,
+      "name": "Zero",
+      "description": "Must be the numeric literal 0."
+    },
+    {
+      "id": 2728353,
+      "name": "Empty Values",
+      "description": "Must be \"\"."
+    },
+    {
+      "id": 2728354,
+      "name": "Max Values",
+      "description": "Provide the exact minimum and maximum allowed values for numeric or date fields."
+    },
+    {
+      "id": 2728355,
+      "name": "Min Values",
+      "description": "Provide the exact minimum and maximum allowed values for numeric or date fields."
+    },
+    {
+      "id": 2728356,
+      "name": "Overflow",
+      "description": "Provide values just beyond the allowed minimum or maximum boundaries."
+    },
+    {
+      "id": 2728357,
+      "name": "Underflow",
+      "description": "Provide values just beyond the allowed minimum or maximum boundaries."
+    },
+    {
+      "id": 2728358,
+      "name": "Overly Long Strings",
+      "description": "Provide strings longer than the maximum allowed length, or shorter than the minimum required length."
+    },
+    {
+      "id": 2728359,
+      "name": "Overly Short Strings",
+      "description": "Provide strings longer than the maximum allowed length, or shorter than the minimum required length."
+    },
+    {
+      "id": 2728360,
+      "name": "Broken Object Level Authorization",
+      "description": "Users access or manipulate data objects without proper authorization."
+    },
+    {
+      "id": 2728361,
+      "name": "Access Control",
+      "description": "Restricting resources and actions users can access based on roles, permissions, or attributes."
+    },
+    {
+      "id": 2728362,
+      "name": "Auth Failures",
+      "description": "Authentication is weak, misconfigured, or bypassed, allowing unauthorized access."
+    },
+    {
+      "id": 2728363,
+      "name": "SQL Injection",
+      "description": "Insert malicious SQL code into input fields to test for SQL injection vulnerabilities."
+    },
+    {
+      "id": 2728364,
+      "name": "XSS Injection",
+      "description": "Inject JavaScript or HTML tags to test for cross-site scripting vulnerabilities."
+    },
+    {
+      "id": 2728365,
+      "name": "Fuzzy Input",
+      "description": "Send large or randomly generated payloads to test input validation and stability."
+    },
+    {
+      "id": 2728366,
+      "name": "Command Injection",
+      "description": "Insert shell commands into inputs to test for command execution vulnerabilities."
+    },
+    {
+      "id": 2728367,
+      "name": "JSON Injection",
+      "description": "Insert malicious or unexpected JSON structures to test parsing and validation."
+    },
+    {
+      "id": 2728368,
+      "name": "NoSQL Injection",
+      "description": "Provide NoSQL-specific malicious queries or operators to test for injection vulnerabilities."
+    },
+    {
+      "id": 2728369,
+      "name": "Other",
+      "description": "Test cases not classified under existing categories."
+    }
+  ],
+  "projectAssociations": [],
+  "moduleSettings": [
+    {
+      "id": "1046492",
+      "name": "Default module",
+      "description": "",
+      "moduleVariables": [],
+      "openApiInfo": {}
+    },
+    {
+      "id": "1046494",
+      "name": "Default module",
+      "description": "",
+      "moduleVariables": [],
+      "openApiInfo": {}
+    }
+  ]
+}
