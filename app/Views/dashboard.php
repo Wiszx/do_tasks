@@ -1,5 +1,5 @@
 <?php
-$pageTitle = 'Dashboard';
+$pageTitle = 'Dashboard2';
 ?>
 <?= $this->extend('layouts/main_layout') ?>
 
