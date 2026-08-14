@@ -1,0 +1,14 @@
+name: Auto Deploy to cPanel
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger cPanel Update
+        run: |
+          curl -u "wisq7763:JXV4QxVdkxaK59" "https://wiszx.com:2083/json-api/cpanel?cpanel_jsonapi_user=wisq7763&cpanel_jsonapi_apiversion=2&cpanel_jsonapi_module=VersionControl&cpanel_jsonapi_func=update&repository_root=/home/wisq7763/repositories/do_tasks"
